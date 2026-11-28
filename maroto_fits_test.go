@@ -9,16 +9,16 @@ import (
 	"github.com/johnfercher/go-tree/node"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/johnfercher/maroto/v2"
-	"github.com/johnfercher/maroto/v2/pkg/components/col"
-	"github.com/johnfercher/maroto/v2/pkg/components/page"
-	"github.com/johnfercher/maroto/v2/pkg/components/row"
-	"github.com/johnfercher/maroto/v2/pkg/components/text"
-	"github.com/johnfercher/maroto/v2/pkg/config"
-	"github.com/johnfercher/maroto/v2/pkg/consts/pagesize"
-	"github.com/johnfercher/maroto/v2/pkg/core"
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
-	"github.com/johnfercher/maroto/v2/pkg/props"
+	"github.com/vanclief/maroto/v2"
+	"github.com/vanclief/maroto/v2/pkg/components/col"
+	"github.com/vanclief/maroto/v2/pkg/components/page"
+	"github.com/vanclief/maroto/v2/pkg/components/row"
+	"github.com/vanclief/maroto/v2/pkg/components/text"
+	"github.com/vanclief/maroto/v2/pkg/config"
+	"github.com/vanclief/maroto/v2/pkg/consts/pagesize"
+	"github.com/vanclief/maroto/v2/pkg/core"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/props"
 )
 
 // A 20 mm page with no margins, so the arithmetic in the boundary tests is plain.

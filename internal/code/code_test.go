@@ -11,13 +11,13 @@ import (
 
 	"github.com/boombuler/barcode/qr"
 
-	"github.com/johnfercher/maroto/v2/pkg/consts/barcode"
+	"github.com/vanclief/maroto/v2/pkg/consts/barcode"
 
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
-	"github.com/johnfercher/maroto/v2/internal/code"
-	"github.com/johnfercher/maroto/v2/pkg/props"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/internal/code"
+	"github.com/vanclief/maroto/v2/pkg/props"
 )
 
 func TestNew(t *testing.T) {

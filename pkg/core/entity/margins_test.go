@@ -3,7 +3,7 @@ package entity_test
 import (
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
 	"github.com/stretchr/testify/assert"
 )

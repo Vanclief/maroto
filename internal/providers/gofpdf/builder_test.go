@@ -4,13 +4,13 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontfamily"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontfamily"
 
-	"github.com/johnfercher/maroto/v2/internal/fixture"
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/internal/fixture"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf"
 )
 
 func TestNewBuilder(t *testing.T) {

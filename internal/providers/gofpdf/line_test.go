@@ -4,13 +4,13 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf"
-	"github.com/johnfercher/maroto/v2/mocks"
-	"github.com/johnfercher/maroto/v2/pkg/consts/linestyle"
-	"github.com/johnfercher/maroto/v2/pkg/consts/orientation"
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
-	"github.com/johnfercher/maroto/v2/pkg/props"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf"
+	"github.com/vanclief/maroto/v2/mocks"
+	"github.com/vanclief/maroto/v2/pkg/consts/linestyle"
+	"github.com/vanclief/maroto/v2/pkg/consts/orientation"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/props"
 )
 
 func TestNewLine(t *testing.T) {

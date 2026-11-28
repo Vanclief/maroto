@@ -3,8 +3,8 @@ package metrics_test
 import (
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/metrics"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/pkg/metrics"
 )
 
 func TestTime_Normalize(t *testing.T) {

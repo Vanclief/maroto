@@ -3,11 +3,11 @@ package entity_test
 import (
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/johnfercher/maroto/v2/pkg/consts/extension"
+	"github.com/vanclief/maroto/v2/pkg/consts/extension"
 )
 
 func TestImage_AppendMap(t *testing.T) {

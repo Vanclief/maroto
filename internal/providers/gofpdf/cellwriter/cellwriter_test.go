@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/fixture"
-	"github.com/johnfercher/maroto/v2/mocks"
-	"github.com/johnfercher/maroto/v2/pkg/consts/border"
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/internal/fixture"
+	"github.com/vanclief/maroto/v2/mocks"
+	"github.com/vanclief/maroto/v2/pkg/consts/border"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf/cellwriter"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf/cellwriter"
 
 	"github.com/stretchr/testify/assert"
 )

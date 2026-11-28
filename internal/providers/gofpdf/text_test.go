@@ -5,17 +5,17 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf"
-	"github.com/johnfercher/maroto/v2/pkg/consts/align"
-	"github.com/johnfercher/maroto/v2/pkg/consts/breakline"
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontfamily"
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontstyle"
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
-	"github.com/johnfercher/maroto/v2/pkg/props"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf"
+	"github.com/vanclief/maroto/v2/pkg/consts/align"
+	"github.com/vanclief/maroto/v2/pkg/consts/breakline"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontfamily"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontstyle"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/props"
 
-	"github.com/johnfercher/maroto/v2/mocks"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
+	"github.com/vanclief/maroto/v2/mocks"
 )
 
 func TestNewText(t *testing.T) {

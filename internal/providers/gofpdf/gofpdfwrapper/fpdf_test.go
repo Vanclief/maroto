@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf/gofpdfwrapper"
 	"github.com/phpdave11/gofpdf"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf/gofpdfwrapper"
 )
 
 func TestNewCustom(t *testing.T) {

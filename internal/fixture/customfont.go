@@ -1,7 +1,7 @@
 package fixture
 
 import (
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontstyle"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontstyle"
 )
 
 type TestFont struct {

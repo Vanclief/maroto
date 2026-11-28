@@ -3,11 +3,11 @@ package merror_test
 import (
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/merror"
+	"github.com/vanclief/maroto/v2/internal/merror"
 
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontfamily"
-	"github.com/johnfercher/maroto/v2/pkg/consts/fontstyle"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontfamily"
+	"github.com/vanclief/maroto/v2/pkg/consts/fontstyle"
 )
 
 func TestDefaultErrorText(t *testing.T) {

@@ -5,15 +5,15 @@ import (
 	"fmt"
 	"testing"
 
-	gofpdf2 "github.com/johnfercher/maroto/v2/internal/providers/gofpdf"
+	gofpdf2 "github.com/vanclief/maroto/v2/internal/providers/gofpdf"
 
-	"github.com/johnfercher/maroto/v2/internal/fixture"
-	"github.com/johnfercher/maroto/v2/internal/math"
 	"github.com/phpdave11/gofpdf"
 	"github.com/stretchr/testify/mock"
+	"github.com/vanclief/maroto/v2/internal/fixture"
+	"github.com/vanclief/maroto/v2/internal/math"
 
-	"github.com/johnfercher/maroto/v2/mocks"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/mocks"
 )
 
 func TestNewImage(t *testing.T) {

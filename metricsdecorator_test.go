@@ -4,20 +4,20 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2"
+	"github.com/vanclief/maroto/v2"
 
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
-	"github.com/johnfercher/maroto/v2/pkg/components/text"
+	"github.com/vanclief/maroto/v2/pkg/components/text"
 
 	"github.com/johnfercher/go-tree/node"
-	"github.com/johnfercher/maroto/v2/pkg/components/col"
-	"github.com/johnfercher/maroto/v2/pkg/components/row"
-	"github.com/johnfercher/maroto/v2/pkg/core"
+	"github.com/vanclief/maroto/v2/pkg/components/col"
+	"github.com/vanclief/maroto/v2/pkg/components/row"
+	"github.com/vanclief/maroto/v2/pkg/core"
 
-	"github.com/johnfercher/maroto/v2/mocks"
-	"github.com/johnfercher/maroto/v2/pkg/components/page"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/mocks"
+	"github.com/vanclief/maroto/v2/pkg/components/page"
 )
 
 func TestNewMetricsDecorator(t *testing.T) {

@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/core/entity"
+	"github.com/vanclief/maroto/v2/pkg/core/entity"
 
-	"github.com/johnfercher/maroto/v2/internal/math"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/internal/math"
 )
 
 func TestNewMath(t *testing.T) {

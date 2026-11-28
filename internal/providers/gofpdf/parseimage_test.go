@@ -7,10 +7,10 @@ import (
 	"image/png"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/internal/providers/gofpdf"
-	"github.com/johnfercher/maroto/v2/pkg/consts/extension"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"github.com/vanclief/maroto/v2/internal/providers/gofpdf"
+	"github.com/vanclief/maroto/v2/pkg/consts/extension"
 )
 
 func TestFromBytes(t *testing.T) {

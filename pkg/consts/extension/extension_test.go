@@ -3,8 +3,8 @@ package extension_test
 import (
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/consts/extension"
 	"github.com/stretchr/testify/assert"
+	"github.com/vanclief/maroto/v2/pkg/consts/extension"
 )
 
 func TestType_IsValid(t *testing.T) {

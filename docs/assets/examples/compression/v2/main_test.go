@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/johnfercher/maroto/v2/pkg/test"
+	"github.com/vanclief/maroto/v2/pkg/test"
 )
 
 func TestGetMaroto(t *testing.T) {
